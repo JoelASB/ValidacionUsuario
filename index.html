@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validador PHP - Grupo 2</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Validador de Usuarios PHP</h1>
+
+        <div class="form-group">
+            <label>👤 Nombre:</label>
+            <input type="text" id="nombre" placeholder="Juan Pérez">
+            <div id="nombre-msg" class="message"></div>
+        </div>
+
+        <div class="form-group">
+            <label>Email:</label>
+            <input type="email" id="email" placeholder="usuario@email.com">
+            <div id="email-msg" class="message"></div>
+        </div>
+
+        <div class="form-group">
+            <label>Teléfono:</label>
+            <input type="tel" id="telefono" placeholder="+51 987654321">
+            <div id="telefono-msg" class="message"></div>
+        </div>
+
+        <button class="btn" onclick="validar()">🔍 Validar Usuario</button>
+
+        <div class="demo-buttons">
+            <button class="btn clear" onclick="limpiar()">🧹 Limpiar</button>
+        </div>
+
+    </div>
+
+    <script src="js/validator.js"></script>
+</body>
+
+</html>
